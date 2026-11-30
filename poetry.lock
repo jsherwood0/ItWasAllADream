@@ -511,7 +511,7 @@ six = "*"
 
 [package.source]
 type = "git"
-url = "https://github.com/jsherwood0/impacket.git"
+url = "https://github.com/jsherwood0/impacket"
 reference = "custom-local-dependencies"
 resolved_reference = "65b774ded17a79f1041397202852eab0c24cd039"
 
@@ -1126,4 +1126,4 @@ type = ["pytest-mypy"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.8.0"
-content-hash = "5e146a7bbbbfda3a7510ba7a00dba2f5fc3d1d5826e14db896e0e88169c6834f"
+content-hash = "6233d7bc7889562b2aa2453749f45449946aa1707dd69e156affe9fbe4aae212"
